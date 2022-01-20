@@ -9,4 +9,6 @@ The general pattern of a **deprecation cycle** is this:
 
 # Major JSON changes
 
- - **0.8.0 -> 0.10.0**: ["LayerDef.intGridValues" array order is no longer relevant](https://github.com/deepnight/ldtk/wiki/%5B0.10.0%5D-LayerDef.intGridValues-array-order-is-no-longer-relevant)
+ - **0.10.0 -> 0.12.0**: [Multi-worlds](https://github.com/deepnight/ldtk/wiki/%5B0.10.0%5D-Multi-worlds)
+ - **0.10.0 -> 0.12.0**: ["LayerDef.intGridValues" array order is no longer relevant](https://github.com/deepnight/ldtk/wiki/%5B0.10.0%5D-LayerDef.intGridValues-array-order-is-no-longer-relevant)
+ - **0.8.0 -> 0.10.0**: [New IntGrid CSV format in Json](https://github.com/deepnight/ldtk/wiki/%5B0.8.0%5D-New-IntGrid-CSV-format-in-Json)
