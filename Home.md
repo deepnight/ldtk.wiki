@@ -1,5 +1,3 @@
-This Wiki will help developers to keep track of major changes in the LDtk JSON format.
-
 # Major JSON changes
 
  - **0.10.0 -> 0.12.0**: [Multi-worlds](https://github.com/deepnight/ldtk/wiki/%5B0.10.0%5D-Multi-worlds)
