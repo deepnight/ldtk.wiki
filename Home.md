@@ -12,3 +12,7 @@ The general pattern of a **deprecation cycle** is this:
 3. starting from version `x.y+2`, the old format is permanently dropped and the new format becomes the norm.
 
 Example: `0.8.0 -> 0.10.0` means "change happened in 0.8.0" and "old format support will be dropped in 0.10.0".
+
+# Pull Request guidelines
+1. **One PR, one Issue.** Each PR (Pull Request) should only bring changes to a single aspect of the App. Avoid creating PR that contain multiple separate changes at once (like updating the app UI, while also fixing a bug on the Save action). 
+2. **No binary, no .css, no .min.css**. A PR should never contain commits of `*.css` or `*.min.css` (only `*.scss`)
