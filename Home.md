@@ -6,12 +6,7 @@
 
 # Deprecation cycle
 
-The general pattern of a **deprecation cycle** is this:
-1. a breaking change is introduced in update `x.y`
-2. until version `x.y+2` (ie. 2 "major" versions later), the old JSON format will be preserved, along with the new format.
-3. starting from version `x.y+2`, the old format is permanently dropped and the new format becomes the norm.
-
-Example: `0.8.0 -> 0.10.0` means "change happened in 0.8.0" and "old format support will be dropped in 0.10.0".
+Please check the [documentation about Deprecated fields](https://ldtk.io/go/deprecationsDoc) on the official website.
 
 # Pull Request guidelines
 1. **One PR, one Issue.** Each PR (Pull Request) should only bring changes to a single aspect of the App. Avoid creating PR that contain multiple separate changes at once (like updating the app UI, while also fixing a bug on the Save action). 
